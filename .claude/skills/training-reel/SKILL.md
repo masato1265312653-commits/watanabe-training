@@ -26,12 +26,10 @@ description: 渡邊将人さんのInstagramトレーニング紹介リール(動
 
 ———
 
-渡邊将人
-Athletic Trainer
-Strength and Conditioning Coach
+・Athletic Trainer
+・Strength and Conditioning Coach
 
-幅広く、深く。
-選手を支えるトレーナー
+【幅広く、深く。選手を支えるトレーナー】
 
 @watanabe__at
 
